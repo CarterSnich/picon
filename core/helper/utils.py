@@ -48,4 +48,8 @@ def unload_module(path):
 
 
 def get_percentage(n, of):
-    return ceil((n / of) * 100)
+    if of == 0:
+        raise ValueError("of cannot be zero")
+    if n > of:
+        raise ValueError(f"n ({n}) cannot be greater than of ({of})")
+    return min(100, ceil((n / of) * 100))
