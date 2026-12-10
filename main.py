@@ -1,6 +1,7 @@
 import os
 from time import sleep_ms, ticks_ms, sleep
 
+import gc
 from sys import print_exception
 
 from assets.boot_logo import BOOT_LOGO
@@ -188,6 +189,10 @@ if __name__ == '__main__':
         display.show()
 
         i += 1
+
+    del apps_dirs, process_count, i, name, module_path, module
+    del app_name, app_category, category, percentage
+    gc.collect()
 
     sleep_ms(500)
 
