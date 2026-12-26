@@ -54,7 +54,7 @@ for category in apps:
     i += 1
 
 del apps_dirs, process_count, i, name, module_path, module
-del app_name, app_category, category, percentage
+del app_name, app_category, category, percentage, BOOT_LOGO
 gc.collect()
 
 sleep_ms(500)
