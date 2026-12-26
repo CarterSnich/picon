@@ -5,7 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="51ba6048-5cff-4492-b326-75a385e22425" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/BattleCity/Tank.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/BattleCity/Tank.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,58 +33,58 @@
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.0" />
-      <entry key="M10" value="1.0" />
-      <entry key="M15" value="1.0" />
-      <entry key="M30" value="1.0" />
-      <entry key="H1" value="1.0" />
-      <entry key="H2" value="1.0" />
-      <entry key="H4" value="1.0" />
-      <entry key="D1" value="1.0" />
-      <entry key="W1" value="1.0" />
+      <entry key="S5" value="1.000000000003477" />
+      <entry key="S10" value="1.000001999508511" />
+      <entry key="S30" value="1.0306575910259286" />
+      <entry key="S60" value="1.4680869405651726" />
+      <entry key="M2" value="2.912790887743761" />
+      <entry key="M5" value="5.509863807157763" />
+      <entry key="M10" value="7.085330863017119" />
+      <entry key="M15" value="7.797640821927614" />
+      <entry key="M30" value="8.709000029650209" />
+      <entry key="H1" value="9.289310410112648" />
+      <entry key="H2" value="9.62528835393957" />
+      <entry key="H4" value="9.807347831539206" />
+      <entry key="D1" value="9.96711326360837" />
+      <entry key="W1" value="9.995282259289995" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS500" value="1.6273168508772434E-160" />
+      <entry key="S2" value="1.129452654340611E-40" />
+      <entry key="S5" value="1.0498982508005909E-16" />
+      <entry key="S10" value="1.0246454268675534E-8" />
+      <entry key="S30" value="0.0021719902365316935" />
+      <entry key="S60" value="0.04660461604317425" />
+      <entry key="M2" value="0.21588102288801173" />
+      <entry key="M5" value="0.5416088932408238" />
+      <entry key="M10" value="0.7359408218334025" />
+      <entry key="M15" value="0.8151332253589588" />
+      <entry key="M30" value="0.9028472879501598" />
+      <entry key="H1" value="0.9501827655510068" />
+      <entry key="H2" value="0.9747731867214068" />
+      <entry key="H4" value="0.9873060248582539" />
+      <entry key="D1" value="0.9978730598122184" />
+      <entry key="W1" value="0.9996958740645958" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="8.5606027472269E-4" />
-      <entry key="MS500" value="0.24350106713581024" />
-      <entry key="S2" value="0.7024658517984493" />
-      <entry key="S5" value="0.8682605857336586" />
-      <entry key="S10" value="0.9318050148682709" />
-      <entry key="S30" value="0.9767310959817" />
-      <entry key="S60" value="0.9882970686902295" />
-      <entry key="M2" value="0.994131313605114" />
-      <entry key="M5" value="0.9976483794788097" />
-      <entry key="M10" value="0.9988234976605275" />
-      <entry key="M15" value="0.999215511231239" />
-      <entry key="M30" value="0.9996076786576016" />
-      <entry key="H1" value="0.9998038200855214" />
-      <entry key="H2" value="0.9999019052314689" />
-      <entry key="H4" value="0.9999509514128525" />
-      <entry key="D1" value="0.9999918250684035" />
-      <entry key="W1" value="0.9999988321485375" />
+      <entry key="MS100" value="0.41465977290722084" />
+      <entry key="MS500" value="0.8385681844409312" />
+      <entry key="S2" value="0.956939750673012" />
+      <entry key="S5" value="0.9825481405896723" />
+      <entry key="S10" value="0.9912374489495245" />
+      <entry key="S30" value="1.0286956559484914" />
+      <entry key="S60" value="1.5037123053970571" />
+      <entry key="M2" value="3.1081258728494876" />
+      <entry key="M5" value="6.032290245972619" />
+      <entry key="M10" value="7.808402696376636" />
+      <entry key="M15" value="8.603251149163926" />
+      <entry key="M30" value="9.606515847744388" />
+      <entry key="H1" value="10.236656378249569" />
+      <entry key="H2" value="10.598595336638612" />
+      <entry key="H4" value="10.79390804275417" />
+      <entry key="D1" value="10.964860183786044" />
+      <entry key="W1" value="10.99496006741891" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -100,25 +102,25 @@
     <option name="sortByType" value="true" />
     <option name="sortKey" value="BY_TYPE" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "MicroPython Tools.Sync sources.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "deletionFromPopupRequiresConfirmation": "false",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/LovaRM/Desktop/picon",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "editor.preferences.fonts.default",
-    "settings.editor.splitter.proportion": "0.22425249",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;MicroPython Tools.Sync sources.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;deletionFromPopupRequiresConfirmation&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/LovaRM/Desktop/picon&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.fonts.default&quot;,
+    &quot;settings.editor.splitter.proportion&quot;: &quot;0.22425249&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\LovaRM\Desktop\picon\apps\CountdownTimer" />
