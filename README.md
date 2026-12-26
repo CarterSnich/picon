@@ -44,7 +44,7 @@ replacing the WaveShare RP2040 Zero used during the project's early development.
 ## Getting Started
 
 1. Install MicroPython on your RP2040 board.
-2. Modify `core/config.py` to match your board's pin configuration and display. **Make sure to read
+2. Modify `config.py` to match your board's pin configuration and display. **Make sure to read
    the documentation for the [SSD1309 library ](https://github.com/SinaHosseini7/micropython-ssd1309) when configuring
    the display pins.**
 3. Copy the project files to the board's root directory.

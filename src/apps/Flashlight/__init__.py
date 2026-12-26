@@ -4,7 +4,7 @@ __CATEGORY__ = "tools"
 from machine import Pin
 
 from core import PiconApp, has_elapsed
-from core.config import FLASH, SCREEN_HEIGHT, SCREEN_WIDTH
+from config import FLASH, SCREEN_HEIGHT, SCREEN_WIDTH
 from core.input import Key
 
 LED_OFF = 0

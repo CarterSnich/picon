@@ -1,7 +1,7 @@
 from machine import Pin, SPI
 
-from core import config
-from core.config import SCREEN_WIDTH, SCREEN_HEIGHT
+import config
+from config import SCREEN_WIDTH, SCREEN_HEIGHT
 from lib.ssd1309 import SSD1309_SPI
 
 

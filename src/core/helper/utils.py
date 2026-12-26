@@ -4,7 +4,7 @@ from time import ticks_diff
 
 from sys import modules
 
-from core.config import SCREEN_HEIGHT, SCREEN_WIDTH
+from config import SCREEN_HEIGHT, SCREEN_WIDTH
 
 
 def get_center_x(width: int):

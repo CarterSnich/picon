@@ -6,7 +6,7 @@ from random import randrange
 from apps.RacingGame.civilian import Civilian
 from apps.RacingGame.racer import Racer
 from core.app import PiconGame
-from core.config import SCREEN_HEIGHT, SCREEN_WIDTH
+from config import SCREEN_HEIGHT, SCREEN_WIDTH
 from core.helper import has_not_elapsed
 from core.input import Key
 

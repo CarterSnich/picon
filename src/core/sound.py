@@ -1,6 +1,6 @@
 from machine import Pin, PWM
 
-from core.config import SPEAKER
+from config import SPEAKER
 
 DEFAULT_DUTY_CYCLE = 32768
 DEFAULT_FREQUENCY = 500

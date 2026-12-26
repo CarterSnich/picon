@@ -2,7 +2,7 @@ from time import ticks_ms
 
 from machine import Pin
 
-from core import config
+import config
 from core.helper import has_elapsed
 from lib.keypad import Keypad
 

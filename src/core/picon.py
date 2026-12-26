@@ -1,5 +1,6 @@
 from time import sleep_ms, ticks_ms
 
+import gc
 from sys import print_exception
 
 from assets.menu_sprites import GAMES_OR_TOOLS, ARROW_RIGHT
@@ -57,6 +58,7 @@ class Picon:
                     path = f"/apps/{item[0]}"
                     __import__(path).Main(self.display, self.input, self.sound).run()
                     unload_module(path)
+                    gc.collect()
                 except BaseException as e:
                     print_exception(e)
                     self.modal("Failed to open")

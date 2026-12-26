@@ -7,7 +7,7 @@ from apps.SnakeGame.direction import Direction
 from apps.SnakeGame.food import Food
 from apps.SnakeGame.snake import Snake
 from core import PiconGame, has_elapsed
-from core.config import SCREEN_WIDTH, SCREEN_HEIGHT
+from config import SCREEN_WIDTH, SCREEN_HEIGHT
 from core.input import Key
 
 INITIAL_HEAD_X = 52
