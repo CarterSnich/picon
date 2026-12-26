@@ -3,7 +3,7 @@ from random import choice
 from apps.BattleCity.direction import Direction, DIRECTIONS
 from apps.BattleCity.resources import ENEMY_TANK_N, ENEMY_TANK_E, ENEMY_TANK_S, ENEMY_TANK_W
 from apps.BattleCity.tank import Tank
-from core import randbool
+from core import randbool, GameObject
 
 
 class EnemyTank(Tank):
@@ -17,7 +17,7 @@ class EnemyTank(Tank):
         super().__init__(sprites, x, y, direction, speed)
 
 
-    def update(self, current_ms, obstacles):
+    def update(self, current_ms, obstacles: list[GameObject]):
         will_change_direction = randbool()
         if will_change_direction:
             self.move(choice(DIRECTIONS), obstacles)

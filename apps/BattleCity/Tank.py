@@ -1,4 +1,3 @@
-from apps.BattleCity import EnemyTank
 from apps.BattleCity.direction import Direction
 from core import GameObject, Sprite, SCREEN_WIDTH, SCREEN_HEIGHT
 
@@ -15,7 +14,7 @@ class Tank(GameObject):
         super().__init__(self.sprites[direction], x, y)
 
 
-    def move(self, direction: Direction, enemy_tanks: list[EnemyTank]):
+    def move(self, direction: Direction, obstacles: list[GameObject]):
         if self.direction != direction:
             self.direction = direction
             self.sprite = self.sprites[direction]
@@ -32,7 +31,7 @@ class Tank(GameObject):
         self.x = new_x
         self.y = new_y
 
-        for obs in enemy_tanks:
+        for obs in obstacles:
             if obs is not self and self.is_colliding(obs, box_collision=True):
                 self.x = old_x
                 self.y = old_y
