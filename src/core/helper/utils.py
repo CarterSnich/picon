@@ -1,6 +1,7 @@
 from math import ceil
 from random import getrandbits
 from time import ticks_diff
+import os
 
 from sys import modules
 
@@ -53,3 +54,11 @@ def get_percentage(n, of):
     if n > of:
         raise ValueError(f"n ({n}) cannot be greater than of ({of})")
     return min(100, ceil((n / of) * 100))
+
+
+def file_exists(path: str):
+    try:
+        os.stat(path)
+        return True
+    except OSError:
+        return False

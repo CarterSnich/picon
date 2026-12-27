@@ -7,10 +7,13 @@ from core import Sound, Display, unload_module
 from core.helper.utils import get_percentage
 from core.input import Input
 from core.picon import Picon
+from core.settings import Settings
 
 display = Display()
 input = Input()
 sound = Sound()
+settings = Settings(sound, display)
+settings.initialize()
 
 BOOT_LOGO.draw(display, 52, 10)
 display.show()
@@ -57,6 +60,8 @@ del apps_dirs, process_count, i, name, module_path, module
 del app_name, app_category, category, percentage, BOOT_LOGO
 gc.collect()
 
+# load settings
+
 sleep_ms(500)
 
-Picon(apps, display, input, sound).run()
+Picon(apps, display, input, sound, settings).run()
