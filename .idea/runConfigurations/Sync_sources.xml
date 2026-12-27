@@ -17,6 +17,11 @@
         <entry key="$PROJECT_DIR$/build" value="/" />
       </map>
     </option>
+    <option name="syncExcludedPaths">
+      <list>
+        <option value="/settings.json" />
+      </list>
+    </option>
     <option name="syncExcludedPatterns">
       <list>
         <option value=".*" />
