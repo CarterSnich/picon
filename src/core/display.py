@@ -54,7 +54,7 @@ class Display(SSD1309_SPI):
 
     def set_brightness(self, level):
         self.brightness_level = level
-        self.contrast(self.brightness_level * 255 // 10)
+        self.contrast(self.brightness_level * 255 // 4)
 
 
     def text_wrap(self, text, x=0, y=0, gap=0):

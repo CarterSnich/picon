@@ -37,7 +37,7 @@ class Settings:
 
 
     def toggle_brightness(self):
-        level = (self.display.brightness_level + 1) % 11
+        level = (self.display.brightness_level + 1) % 5
         self.display.set_brightness(level)
         self.write()
 

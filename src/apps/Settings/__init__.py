@@ -107,7 +107,7 @@ class Main(PiconApp):
         else:
             self.list_ui.set_items([
                 f"Sound {"on" if self.sound.state else "off"}",
-                f"Brightness {self.display.brightness_level}",
+                f"Brightness {self.display.brightness_level + 1}",
                 f"System Info"
             ])
 
